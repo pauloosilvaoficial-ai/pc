@@ -1,0 +1,7 @@
+{
+  "name": "SHOPSILVA - Gestão Inteligente",
+  "description": "Sistema avançado de controle de estoque, vendas e gestão de equipe para o ecossistema SHOPSILVA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
